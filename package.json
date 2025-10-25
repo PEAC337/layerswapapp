@@ -46,7 +46,7 @@
     "@solana/wallet-adapter-solflare": "0.6.24",
     "@solana/wallet-adapter-walletconnect": "^0.1.16",
     "@solana/wallet-adapter-wallets": "^0.19.32",
-    "@solana/web3.js": "1.66.0",
+    "@solana/web3.js": "1.66.6",
     "@starknet-react/chains": "^3.1.0",
     "@starknet-react/core": "^3.6.3",
     "@stripe/crypto": "^0.0.4",
@@ -134,7 +134,7 @@
   },
   "resolutions": {
     "rpc-websockets": "7.11.0",
-    "@solana/web3.js": "1.66.0",
+    "@solana/web3.js": "1.66.6",
     "@radix-ui/react-dismissable-layer": "1.1.1"
   },
   "engines": {
